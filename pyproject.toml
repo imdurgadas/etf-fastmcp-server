@@ -1,0 +1,26 @@
+[project]
+name = "etf-fastmcp-server"
+version = "0.1.0"
+description = "ETF Analysis MCP Server using FastMCP"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp>=0.1.0",
+    "yfinance>=0.2.0",
+    "pandas>=2.0.0",
+    "pandas-ta>=0.3.14b",
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "pytest-asyncio>=0.21.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["etf_server"]

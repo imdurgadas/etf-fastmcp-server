@@ -1,0 +1,5 @@
+fastmcp>=0.1.0
+yfinance>=0.2.0
+pandas>=2.0.0
+pandas-ta>=0.3.14b
+httpx>=0.24.0

@@ -1,0 +1,18 @@
+{
+    "mcpServers": {
+        "etf-fastmcp": {
+            "type": "stdio",
+            "command": "/path/etf-fastmcp-server/venv/bin/python",
+            "args": [
+                "/path/etf-fastmcp-server/server.py"
+            ],
+            "env": {},
+            "description": "ETF Analysis FastMCP Server - Provides tools for analyzing Indian ETFs with technical indicators and Kite order placement"
+        },
+        "kite": {
+            "type": "sse",
+            "url": "https://mcp.kite.trade/mcp",
+            "description": "Kite MCP Server - Provides tools for Zerodha Kite trading platform integration"
+        }
+    }
+}
